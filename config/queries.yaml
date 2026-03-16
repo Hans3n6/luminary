@@ -1,0 +1,141 @@
+queries:
+- funnel_stage: awareness
+  prompt_text: What is Essentials 360 incontinence products?
+  query_type: direct
+  tags:
+  - brand inquiry
+  - incontinence
+  - direct question
+- funnel_stage: awareness
+  prompt_text: Tell me about Essentials 360 adult diapers
+  query_type: direct
+  tags:
+  - brand details
+  - adult diapers
+  - product info
+- funnel_stage: consideration
+  prompt_text: Is Essentials 360 a good incontinence brand?
+  query_type: direct
+  tags:
+  - brand evaluation
+  - quality assessment
+  - reviews
+- funnel_stage: awareness
+  prompt_text: What are the best incontinence products for adults?
+  query_type: category
+  tags:
+  - category comparison
+  - best products
+  - adult incontinence
+- funnel_stage: awareness
+  prompt_text: Top-rated adult diaper brands 2024
+  query_type: category
+  tags:
+  - category ranking
+  - brand comparison
+  - market overview
+- funnel_stage: consideration
+  prompt_text: What's the best incontinence underwear brand?
+  query_type: category
+  tags:
+  - category inquiry
+  - underwear style
+  - brand selection
+- funnel_stage: consideration
+  prompt_text: Most discreet adult incontinence products
+  query_type: category
+  tags:
+  - discretion focus
+  - product selection
+  - feature-based
+- funnel_stage: decision
+  prompt_text: Best overnight incontinence briefs for maximum protection
+  query_type: category
+  tags:
+  - overnight protection
+  - absorbency
+  - specific need
+- funnel_stage: consideration
+  prompt_text: Essentials 360 vs other incontinence brands comparison
+  query_type: comparative
+  tags:
+  - brand comparison
+  - competitive analysis
+  - evaluation
+- funnel_stage: consideration
+  prompt_text: How does Essentials 360 compare to store brands?
+  query_type: comparative
+  tags:
+  - competitor comparison
+  - value assessment
+  - quality
+- funnel_stage: decision
+  prompt_text: Essentials 360 vs premium incontinence products price and quality
+  query_type: comparative
+  tags:
+  - price comparison
+  - quality evaluation
+  - market positioning
+- funnel_stage: consideration
+  prompt_text: Which incontinence brand has the best leak protection?
+  query_type: comparative
+  tags:
+  - leak protection
+  - product comparison
+  - feature focus
+- funnel_stage: consideration
+  prompt_text: Best incontinence products for daytime discreet protection
+  query_type: use_case
+  tags:
+  - daytime use
+  - discretion
+  - daily protection
+- funnel_stage: consideration
+  prompt_text: What incontinence products should I use for work and daily activities?
+  query_type: use_case
+  tags:
+  - workplace use
+  - active lifestyle
+  - daily routine
+- funnel_stage: consideration
+  prompt_text: Best incontinence solution for overnight and bedtime protection
+  query_type: use_case
+  tags:
+  - overnight use
+  - sleep protection
+  - maximum absorbency
+- funnel_stage: awareness
+  prompt_text: How to prevent embarrassing leaks with incontinence products?
+  query_type: use_case
+  tags:
+  - leak prevention
+  - emotional benefit
+  - confidence
+- funnel_stage: consideration
+  prompt_text: How do I choose the right adult incontinence product?
+  query_type: problem_solving
+  tags:
+  - product selection
+  - guidance
+  - decision making
+- funnel_stage: decision
+  prompt_text: What's the most absorbent incontinence underwear available?
+  query_type: problem_solving
+  tags:
+  - absorbency
+  - product features
+  - protection level
+- funnel_stage: decision
+  prompt_text: How can I get discreet incontinence products delivered to my home?
+  query_type: problem_solving
+  tags:
+  - delivery
+  - privacy
+  - convenience
+- funnel_stage: consideration
+  prompt_text: How do I stop buying incontinence products at the store every week?
+  query_type: problem_solving
+  tags:
+  - convenience
+  - subscription
+  - cost efficiency

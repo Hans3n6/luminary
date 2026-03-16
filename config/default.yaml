@@ -1,0 +1,38 @@
+project:
+  name: "luminary-seo-demo"
+  category: "SEO Tools"
+
+brand:
+  name: "My Brand"
+  domain: "mybrand.com"
+
+engines:
+  chatgpt:
+    enabled: true
+    model: "gpt-4o-mini"
+    api_key_env: "OPENAI_API_KEY"
+  perplexity:
+    enabled: true
+    model: "sonar"
+    api_key_env: "PERPLEXITY_API_KEY"
+  claude:
+    enabled: true
+    model: "claude-haiku-4-5"
+    api_key_env: "ANTHROPIC_API_KEY"
+
+sampling:
+  samples_per_query: 3
+  spread_across_hours: 24
+
+analysis:
+  model: "claude-haiku-4-5"
+  api_key_env: "ANTHROPIC_API_KEY"
+
+storage:
+  database_url_env: "DATABASE_URL"
+  object_store: "local"
+  local_path: "./data/responses"
+
+budget:
+  monthly_cap_usd: 20.0
+  warn_at_percent: 80
